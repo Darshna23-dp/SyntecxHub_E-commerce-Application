@@ -113,7 +113,7 @@ This is a **UI/UX design project**, created as part of a portfolio case study.
 - High-fidelity UI screens
 - Components & Variants
 - Interactive Prototype
-- link: 
+- link: https://www.figma.com/design/RoAVr0McRSQecV0864tAVz/shoes-shopping-Application?node-id=0-1&t=imcJf0Tc2ajSV0CX-1
 
 ---
 
